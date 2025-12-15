@@ -1,0 +1,57 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAF3jvkhiHrC4W-Vu9J_0A1kvni4C5qZrj1w&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.anakpertama{
+    max-width: 1080px;
+    margin: 50px auto;
+    background-color: white;
+    border: 20px solid black;
+}
+
+header{
+    background-color: gray;
+}
+
+.navbar ul li{
+    list-style-type: none;
+    display: inline;
+}
+
+.kontenkiri img{
+    width:80%;
+}
+.kontenkiri{
+    width: 300px;
+    margin: 10px 10px 10px 10px;
+    padding: 5px;
+    border: 1px solid black;
+    float: left;
+}
+
+.kontentengah{
+    width: 250px;
+    margin: 10px 10px 10px 10px;
+    padding: 5px;
+    border: 1px solid black;
+    float: left;
+}
+
+.kontenkanan{
+    width: 250px;
+    margin: 10px 10px 10px 10px;
+    padding: 5px;
+    border: 1px solid black;
+    float: left;
+}
+
+.clearfix{
+    clear: both;
+}
